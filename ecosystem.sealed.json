@@ -1,0 +1,8 @@
+{
+  "algorithm": "aes-256-gcm",
+  "repository": "eco-environment-digital-twin",
+  "iv": "fxWxVC_ONkTB5jZb",
+  "authTag": "c_vw3mSvPpMqPGO2TNIE7A",
+  "ciphertext": "oY3zMKWyOz-JPDUmk2UJ8h2u-RH05zEXtT4ALkKEeMTlVazqtdhjOPk5cn_t4_45XkkqmKPOm3sLHH3TCmkFSvf9oxAlKjISfmqIKZe6DG_ZeK3nsIQax_ySo7LGnNW5372yncmeznDXGLgLFC321M6Fc-nCsf6fKiO9w2pq4amUVgCWpze8hKIzZNbi6U-P_P6-NhbZRQ_EF8wEgHS7FBjAiY4EDEKvrXGkiaZiMXPt57WiMatYwcN9VkbseFBHwAlTOSMudAs9r0wIevuhfXsy7XLJKwa4_hShvb_COs8ozqrpnenklvun8OdST2LTc8XPrcn6iQ7c9gG4NdhAZgQjTIwwDvHJmu99P3WI5PkUw2E176gm4jHV7s-5F-3IoIT_Y8i7AxmJUFk4I0_xfEJIKSPliNzKufTvQaJ-vlTs6FpCk5kfwngUUMQO72XyMuhmhCxGnLM0CYOnL1LY4Z_4-B043xaCzLqUeUjbhGRZXV3vt8DpaBuDG42cAEWvThfWdQLqYmN6M2EQxfkJk2-aVjd5gvf_1tBWZgHDPLbk4mYX2Mm8KBAG3rsBPc8zx40WBG8tEsO02f77jUPXk_fxRt8k5EvmyV81nvEgHh8NoMrRHi8gxtZ7zjPtLU4RklLb7MsQR_f2rufiYZucjXQ2dANDqeaq6rvzXuH0Qc4qdnDxWxK7pnqsyWHgjnOWhi6lhptqhKH1d_3SP3mUQYfJYkcPl-T4Z77lOmoYWzKiBh14pUS4CZ4mHNNzBhDaWm3VaXVZvU28yg",
+  "encryptedAt": "2026-12-11T07:04:29.999Z"
+}
